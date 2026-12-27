@@ -1,4 +1,5 @@
 # مخرجات البناء
 *.o
-tests/test_arabic
-bench/benchmark
+*.a
+tibyan-arabic/tests/test_arabic
+tibyan-arabic/bench/benchmark
